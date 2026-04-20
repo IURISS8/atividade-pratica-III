@@ -1,0 +1,33 @@
+.layout-principal {
+  display: flex;
+  height: 100vh;
+}
+.menu {
+  background-color: black;
+  color: white;
+  width: 200px;
+}
+.div-cabecalho {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.cabecalho {
+  background-color: gray;
+  height: 60px;
+  padding: 10px;
+}
+.blocos {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  padding: 10px;
+  gap: 10px;
+}
+.bloco {
+  background-color: rgb(160, 224, 224);
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

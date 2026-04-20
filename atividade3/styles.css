@@ -1,0 +1,54 @@
+.layout-principal {
+  display: flex;
+  height: 100vh;
+}
+
+.menu {
+  background-color: #333;
+  color: white;
+  width: 200px;
+  padding: 10px;
+}
+
+.area-principal {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+  padding: 10px;
+}
+
+.cabecalho {
+  background-color: #ff0055;
+  color: white;
+  padding: 15px;
+  height: 60px;
+}
+
+.linha-superior {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.bloco {
+  background-color: #00d4ff;
+  flex: 1;
+  height: 80px;
+}
+
+.linha-inferior {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  gap: 10px;
+}
+
+.bloco-grande {
+  background-color: #ffaa00;
+  flex: 2;
+}
+.bloco-pequeno {
+  background-color: #00ff88;
+  flex: 1;
+}

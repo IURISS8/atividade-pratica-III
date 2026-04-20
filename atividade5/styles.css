@@ -1,0 +1,11 @@
+.blocos{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.bloco {
+  background-color: #4682b4;
+  height: 150px;
+  width: 500px;
+  flex-grow: 1;
+}
